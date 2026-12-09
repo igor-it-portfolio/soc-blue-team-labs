@@ -1,4 +1,4 @@
-# Projeto 02: Investigacao de Brute Force SSH e Pos-Exploracao no Linux
+# Projeto 02: Investigação de Brute Force SSH e Pos-Exploracao no Linux
 
 ## 1. Cenario e Objetivo
 Triagem de alerta SOC N1 envolvendo multiplas falhas de login SSH no servidor srv-prod. O objetivo foi filtrar logs via CLI, identificar o IP atacante, separar falsos positivos de invasao real e escalonar para o SOC N2.
