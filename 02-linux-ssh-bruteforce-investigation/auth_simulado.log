@@ -1,0 +1,19 @@
+Dec  7 01:12:04 srv-prod sshd[1021]: Accepted publickey for deploy from 10.0.1.50 port 51234 ssh2
+Dec  7 01:45:10 srv-prod sshd[1045]: Failed password for root from 185.220.101.4 port 44120 ssh2
+Dec  7 01:45:12 srv-prod sshd[1045]: Failed password for root from 185.220.101.4 port 44122 ssh2
+Dec  7 01:45:14 srv-prod sshd[1045]: Failed password for root from 185.220.101.4 port 44125 ssh2
+Dec  7 01:45:16 srv-prod sshd[1045]: Failed password for admin from 185.220.101.4 port 44128 ssh2
+Dec  7 01:45:18 srv-prod sshd[1045]: Failed password for admin from 185.220.101.4 port 44130 ssh2
+Dec  7 02:10:01 srv-prod sshd[1102]: Failed password for ubuntu from 45.33.32.156 port 38910 ssh2
+Dec  7 02:10:03 srv-prod sshd[1102]: Failed password for ubuntu from 45.33.32.156 port 38912 ssh2
+Dec  7 02:10:05 srv-prod sshd[1102]: Failed password for ubuntu from 45.33.32.156 port 38915 ssh2
+Dec  7 02:10:07 srv-prod sshd[1102]: Failed password for ubuntu from 45.33.32.156 port 38919 ssh2
+Dec  7 02:10:09 srv-prod sshd[1102]: Failed password for ubuntu from 45.33.32.156 port 38922 ssh2
+Dec  7 02:10:11 srv-prod sshd[1102]: Failed password for ubuntu from 45.33.32.156 port 38925 ssh2
+Dec  7 02:10:14 srv-prod sshd[1105]: Accepted password for ubuntu from 45.33.32.156 port 38930 ssh2
+Dec  7 02:11:02 srv-prod sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash svc_backup
+Dec  7 02:11:45 srv-prod sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Dec  7 03:00:01 srv-prod CRON[1210]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec  7 03:00:02 srv-prod CRON[1210]: pam_unix(cron:session): session closed for user root
+Dec  7 04:15:20 srv-prod sshd[1301]: Failed password for root from 185.220.101.4 port 50112 ssh2
+Dec  7 04:15:22 srv-prod sshd[1301]: Failed password for root from 185.220.101.4 port 50115 ssh2
